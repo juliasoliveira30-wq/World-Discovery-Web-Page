@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descubra o Seu Mundo 🌍</title>
+
+    <link rel="icon" href="https://edube.org/uploads/media/default/0001/04/web-favicon.png">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <h1>Descubra o Seu Mundo &#x1F30D;</h1>
+    <p>Explore os continentes do planeta! 🧭</p>
+
+    <button id="getLocation">Descobrir Localização</button>
+
+    <div class="map-container">
+        <img 
+            src="https://upload.wikimedia.org/wikipedia/commons/8/80/World_map_-_low_resolution.svg" 
+            alt="Mapa-múndi" 
+            usemap="#worldmap"
+            id="worldmap-img"
+        >
+    </div>
+
+    <map name="worldmap">
+        <area alt="América do Norte" title="América do Norte" 
+              id="América do Norte" shape="rect" coords="386,283,41,17">
+
+        <area alt="América do Sul" title="América do Sul" 
+              id="América do Sul" shape="rect" coords="209,501,358,288">
+
+        <area alt="Europa" title="Europa" 
+              id="Europa" shape="rect" coords="391,68,505,217">
+
+        <area alt="África" title="África" 
+              id="África" shape="rect" coords="533,217,387,448">
+
+        <area alt="Ásia" title="Ásia" 
+              id="Ásia" shape="rect" coords="893,153,506,1">
+
+        <area alt="Austrália e Oceania" title="Austrália e Oceania" 
+              id="Austrália e Oceania" shape="rect" coords="679,353,872,480">
+    </map>
+
+    <div id="infoBox"></div>
+
+</body>
+</html>
